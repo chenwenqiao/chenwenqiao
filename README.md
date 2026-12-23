@@ -91,9 +91,12 @@ I am **Haitao Chen (陈海涛)**, a Ph.D. Candidate in **Information and Communi
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/chenwenqiao/Physvoi-WM">Physvoi-WM · OT-CFM Flow Policy & Deployment</a></h3>
-      <div align="center">
-        <img src="./assets/demos/physvoi_benchmark.png" width="100%" alt="Physvoi-WM Performance Comparison"/>
-      </div>
+      <p align="center">
+        <img src="./assets/demos/closed_loop_and_ood_calibration.png" width="100%" alt="Physvoi-WM Performance Comparison"/>
+      </p>
+      <p align="center">
+        <img src="./assets/demos/physvoi_benchmark.png" width="100%" alt="Physvoi-WM Additional Results"/>
+      </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Bimodal%20Obstacle-OT--CFM%20100%25%20vs%20BC%2075%25-10B981?style=flat-square" alt="Bimodal"/>
         <img src="https://img.shields.io/badge/ODE%20Steps-N%3D5%20Euler%20100%25-0EA5E9?style=flat-square" alt="ODE"/>
