@@ -205,7 +205,6 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 
 - ![IEEE WCNC](https://img.shields.io/badge/IEEE%20WCNC-2025-00629B?style=flat-square&logo=ieee&logoColor=white) **Haitao Chen**, Jiao Zhang, Chan Lei, Haitao Zhao, Haijun Wang, and Jibo Wei. *"Importance-Aware Client Scheduling and Resource Allocation for Federated Learning in UAV Networks."* **Proc. 2025 IEEE WCNC**, pp. 1–6, 2025.
 
-- ![IEEE ICCC](https://img.shields.io/badge/IEEE%2FCIC%20ICCC-2025-00629B?style=flat-square&logo=ieee&logoColor=white) **Haitao Chen**, Fuhao Liu, Jiansong Miao, Junsheng Mu, and Yuanhao Cui. *"Towards Energy-Efficient RIS-UAV Assisted ISCC Network: An HDRL Approach."* **Proc. 2025 IEEE/CIC ICCC Workshops**, pp. 1–6, 2025.
 
 <details>
 <summary><b>Full Publication Archive · 其余一作及合作发表论文（含 IEEE TCC / IEEE TCE / ICASSP 2026，点击展开）</b></summary>
