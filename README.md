@@ -147,7 +147,6 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 </details>
 ---
 
-
 ## Featured Open-Source & Research Systems · 代表性工程项目
 
 <table>
@@ -159,8 +158,8 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
       <p><code>PyTorch</code> <code>OT-CFM</code> <code>MuJoCo</code> <code>ONNX FP16</code> <code>CUDA Graph</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>UAV Visual World Model <sub>(uav-dinowm)</sub></h3>
-      <p><b>DINOv2 Latent Dynamics + CEM Closed-Loop Obstacle Avoidance</b></p>
+      <h3><a href="https://github.com/chenwenqiao/PhysDINO-WM">PhysDINO-WM</a> <img src="https://img.shields.io/badge/Public%20Repo-0EA5E9?style=flat-square" alt="Public"/></h3>
+      <p><b>UAV Visual World Model · DINOv2 Latent Dynamics + CEM</b></p>
       <p>基于 DINOv2 视觉潜空间表征与交叉熵方法（CEM）在线规划的无人机闭环视觉避障框架，支持与 DreamerV3、TD-MPC2 主流世界模型同基准评测。</p>
       <p><code>DINOv2</code> <code>World Model</code> <code>CEM</code> <code>DreamerV3</code> <code>TD-MPC2</code></p>
     </td>
