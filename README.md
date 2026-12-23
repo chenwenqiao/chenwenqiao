@@ -249,7 +249,7 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 ## GitHub Telemetry · 研发活跃度
 
 <div align="center">
-  <img height="168em" src="https://github-readme-stats.vercel.app/api?username=chenwenqiao&show_icons=true&hide_border=true&title_color=0EA5E9&icon_color=0EA5E9&text_color=64748B&bg_color=00000000&count_private=true" alt="GitHub Stats"/>
+  <img height="168em" src="https://github-readme-stats.vercel.app/api?username=chenwenqiao&show_icons=true&hide_border=true&hide_rank=true&title_color=0EA5E9&icon_color=0EA5E9&text_color=64748B&bg_color=00000000&count_private=true" alt="GitHub Stats"/>
   <img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenwenqiao&layout=compact&hide_border=true&title_color=0EA5E9&text_color=64748B&bg_color=00000000&langs_count=6" alt="Top Languages"/>
 </div>
 
