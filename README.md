@@ -193,19 +193,15 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
   > 面向复杂三维城市环境多无人机数据采集，提出融合信息素奖励塑形机制的多智能体深度强化学习框架，有效缓解稀疏奖励与三维遮挡下的协同探索难题。
 
 - ![IEEE GLOBECOM](https://img.shields.io/badge/IEEE%20GLOBECOM-2026%20Poster-0EA5E9?style=flat-square&logo=ieee&logoColor=white) ![Accepted](https://img.shields.io/badge/Accepted%20%26%20Presented-Macau%20Dec%202026-10B981?style=flat-square) **Haitao Chen**, Jiao Zhang, Xinfeng Deng, Li Zhou, Haijun Wang, and Haitao Zhao\*. *"Energy-Constrained UAV-Assisted WSN Data Collection: A Joint Trajectory Planning and Charging Scheduling Approach."* **IEEE Global Communications Conference (GLOBECOM)**, Macau S.A.R., China, Dec. 7–11, 2026.
-  <!-- [SLOT 4] 上传海报与参会证明 PDF 至 ./assets/papers/ 后，取消下方两行注释即可点亮直链徽章：
   <a href="./assets/papers/IEEE_GLOBECOM_2026_Poster.pdf"><img src="https://img.shields.io/badge/Poster-PDF-EF4444?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Poster PDF"/></a>
   <a href="./assets/papers/IEEE_GLOBECOM_2026_Certificate.pdf"><img src="https://img.shields.io/badge/Certificate-IEEE%20Macau-00629B?style=flat-square&logo=ieee&logoColor=white" alt="Certificate"/></a>
-  -->
   > 提出两阶段 ACP（指针网络）+ DECS（动态能耗感知充电调度）框架，将难解 MINLP 解耦为可实时在线执行的策略：100 SNs 仅落后 Gurobi 精确解 **0.48%**，200 SNs 零样本泛化实现 **>122× 计算加速**（6.19 s vs. 753.41 s）。
 
 - ![IEEE IoTJ](https://img.shields.io/badge/IEEE%20IoT%20Journal-Under%202nd%20Revision-6366F1?style=flat-square&logo=ieee&logoColor=white) **Haitao Chen** et al. *"Spatiotemporal Decoupling for Energy-Aware UAV-UGV Collaboration: A Cascaded Framework of Trajectory Planning and Hybrid-Action Scheduling."* **IEEE Internet of Things Journal** *(Under 2nd-Round Double-Blind Review)*.
   > 面向能耗受限的空地异构协同巡检与调度任务，提出“轨迹规划先验 + 潜空间混合动作强化学习（HyAR / HACS）”级联时空解耦框架，显著提升复杂混合动作空间下的协同能效与泛化鲁棒性。
 
 - ![JNUDT Highlight](https://img.shields.io/badge/JNUDT-June%202026%20Highlight%20Paper-F59E0B?style=flat-square) 赵海涛, 王海军, **陈海涛**, 张亦弛, 魏急波. *"面向无人机集群的通信与组网技术 (Communication and Networking Technologies for Unmanned Aerial Vehicle Swarms)."* **国防科技大学学报 (Journal of National University of Defense Technology)**, 2026, 48(3): 12–35.
-  <!-- [SLOT 5] 上传亮点论文推文截图至 ./assets/honors/jnudt_highlight_202606.jpg 后，取消下方注释：
   <a href="./assets/honors/jnudt_highlight_202606.jpg"><img src="https://img.shields.io/badge/Featured-2026年6月亮点论文-F59E0B?style=flat-square" alt="Highlight Paper"/></a>
-  -->
   > **入选《国防科技大学学报》2026 年 6 月亮点论文**。系统梳理无人机集群通信与组网在物理层、数据链路层及网络层的核心挑战，深入剖析通算控深度耦合效应及“意图理解-环境适配-资源调度”三位一体智能架构，并展望未来空天地一体化演进路径。
 
 - ![IEEE WCNC](https://img.shields.io/badge/IEEE%20WCNC-2025-00629B?style=flat-square&logo=ieee&logoColor=white) **Haitao Chen**, Jiao Zhang, Chan Lei, Haitao Zhao, Haijun Wang, and Jibo Wei. *"Importance-Aware Client Scheduling and Resource Allocation for Federated Learning in UAV Networks."* **Proc. 2025 IEEE WCNC**, pp. 1–6, 2025.
