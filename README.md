@@ -228,7 +228,7 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 | Category | Details |
 | :--- | :--- |
 | **Invention Patents · 发明专利** | • 《基于决斗深度循环Q网络的动态多信道接入方法和装置》(ZL202210923594.8)<br/>• 《面向虚拟化容器与NS-3的数据通信交互系统和方法》(ZL202411763335.9)<br/>• 《一种空地协同规划与调度方法、装置、设备和存储介质》(实质审查中)<br/>• 《一种动态频率集分配方法、装置、计算机设备和存储介质》(实质审查中) |
-| **Academic Peer Review · 审稿服务** | 长期担任无线通信、车联网（IoV）及智能交通系统（ITS）领域多个 IEEE 国际期刊与会议审稿人 |
+| **Academic Peer Review · 审稿服务** | 长期担任无线通信（IEEE JSAC、IEEE TWC）、物联网与车联网（IEEE IoTJ、IEEE TVT）及智能交通系统（IEEE T-ITS）领域多个 IEEE 国际期刊与会议审稿人 |
 
 ---
 
