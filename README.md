@@ -121,18 +121,14 @@ I am **Haitao Chen (陈海涛)**, a Ph.D. Candidate in **Information and Communi
   </tr>
 </table>
 
-<!-- [SLOT 3] MP4 闭环演示视频接口（上传方式：在 GitHub 网页端编辑此 README，直接将 .mp4 拖拽到编辑框生成 asset URL 后取消下方注释并替换链接）
 <details open>
 <summary><b>Closed-Loop Video Demos · 闭环控制 MP4 演示视频（点击展开/收起）</b></summary>
-<br/>
 
 **Demo 1 — Physvoi-WM Closed-Loop Control & Bimodal Obstacle Avoidance**
 
-https://github.com/user-attachments/assets/REPLACE_WITH_YOUR_MP4_ASSET_ID
+https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 
 </details>
--->
-
 ---
 
 ## Featured Open-Source & Research Systems · 代表性工程项目
