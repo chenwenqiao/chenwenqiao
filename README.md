@@ -91,11 +91,9 @@ I am **Haitao Chen (陈海涛)**, a Ph.D. Candidate in **Information and Communi
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/chenwenqiao/Physvoi-WM">Physvoi-WM · OT-CFM Flow Policy & Deployment</a></h3>
-      <!-- [SLOT 1] 上传 Physvoi-WM 性能对比图至 ./assets/demos/physvoi_benchmark.png 后，取消下方注释：
       <div align="center">
         <img src="./assets/demos/physvoi_benchmark.png" width="100%" alt="Physvoi-WM Performance Comparison"/>
       </div>
-      -->
       <p align="center">
         <img src="https://img.shields.io/badge/Bimodal%20Obstacle-OT--CFM%20100%25%20vs%20BC%2075%25-10B981?style=flat-square" alt="Bimodal"/>
         <img src="https://img.shields.io/badge/ODE%20Steps-N%3D5%20Euler%20100%25-0EA5E9?style=flat-square" alt="ODE"/>
@@ -105,11 +103,9 @@ I am **Haitao Chen (陈海涛)**, a Ph.D. Candidate in **Information and Communi
     </td>
     <td width="50%" valign="top">
       <h3 align="center">IEEE GLOBECOM 2026 · ACP-DECS UAV-WSN Scaling</h3>
-      <!-- [SLOT 2] 将 IEEE_GLOBECOM_2026_Poster.pdf 导出为 PNG 上传至 ./assets/demos/globecom2026_poster_preview.png 后，取消下方注释：
       <div align="center">
         <img src="./assets/demos/globecom2026_poster_preview.png" width="100%" alt="IEEE GLOBECOM 2026 Scalability & Trajectory"/>
       </div>
-      -->
       <p align="center">
         <img src="https://img.shields.io/badge/Gap%20vs%20Gurobi-0.48%25-10B981?style=flat-square" alt="Gap"/>
         <img src="https://img.shields.io/badge/Speedup-%3E122x-0EA5E9?style=flat-square" alt="Speedup"/>
