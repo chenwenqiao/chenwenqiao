@@ -253,11 +253,6 @@ https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
   <img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenwenqiao&layout=compact&hide_border=true&title_color=0EA5E9&text_color=64748B&bg_color=00000000&langs_count=6" alt="Top Languages"/>
 </div>
 
-<br/>
-
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=chenwenqiao&bg_color=090D16&color=38BDF8&line=0EA5E9&point=F8FAFC&area=true&area_color=0E7490&hide_border=true" alt="Contribution Activity Graph"/>
-</div>
 
 <!-- ==================== FOOTER BANNER ==================== -->
 <div align="center">
