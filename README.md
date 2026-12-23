@@ -1,6 +1,6 @@
 <!-- ==================== HEADER BANNER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,45:0F2942,100:0E7490&height=225&section=header&text=Haitao%20Chen%20%7C%20%E9%99%88%E6%B5%B7%E6%B6%9B&fontSize=44&fontColor=F8FAFC&fontAlignY=37&desc=Ph.D.%20Candidate%20%40%20NUDT%20%C2%B7%20World%20Models%20%C2%B7%20MARL%20%C2%B7%20Generative%20Wireless%20%26%20UAV%20Autonomy&descAlignY=63&descSize=15&animation=fadeIn" alt="Haitao Chen Header"/>
+  <img width="100%" src="./assets/header.svg" alt="Haitao Chen Header"/>
 </div>
 
 <!-- Dynamic Tech Typing Subtitle -->
