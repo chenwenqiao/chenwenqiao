@@ -38,6 +38,9 @@
     <img src="https://komarev.com/ghpvc/?username=chenwenqiao&style=flat-square&color=6366F1&label=Profile+Views" alt="Profile Views"/>
   </a>
   <img src="https://img.shields.io/badge/Status-Open%20to%20R%26D%20%2F%20Algorithm%20Roles-10B981?style=flat-square" alt="Status"/>
+  <!-- [SLOT 6] 简历制作完成并上传至 ./assets/cv/Haitao_Chen_CV.pdf 后，取消下方注释：
+  <a href="./assets/cv/Haitao_Chen_CV.pdf"><img src="https://img.shields.io/badge/CV%20%2F%20Resume-PDF-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF"/></a>
+  -->
 </div>
 
 ---
