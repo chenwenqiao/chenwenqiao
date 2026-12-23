@@ -122,14 +122,32 @@ I am **Haitao Chen (陈海涛)**, a Ph.D. Candidate in **Information and Communi
 </table>
 
 <details open>
-<summary><b>Closed-Loop Video Demos · 闭环控制 MP4 演示视频（点击展开/收起）</b></summary>
+<summary><b>Closed-Loop Video Demos · 闭环控制与对比演示视频（点击展开/收起）</b></summary>
 
-**Demo 1 — Physvoi-WM Closed-Loop Control & Bimodal Obstacle Avoidance**
+<br/>
+
+#### Demo 1 · 3-Way Counterfactual Comparison (`counterfactual_3way_demo`)
+> 展示反事实干预下的三路并行策略对比，直观呈现世界模型与策略在不同决策分支下的物理演化差异。
+
+https://github.com/user-attachments/assets/c30205ad-0273-4c2b-8961-8cb2c1d1a6de
+
+---
+
+#### Demo 2 · PhysVoI Adaptive Decision-Making (`physvoi_adaptive_decision_demo`)
+> 展示信息价值（VoI）感知的自适应决策双路对比，体现系统在动态不确定场景下的权衡与决策优势。
+
+https://github.com/user-attachments/assets/9636f0b3-0101-41a0-af53-a46a32561adf
+
+---
+
+#### Demo 3 · PhysVoI OT-CFM Closed-Loop Execution (`physvoi_cfm_closed_loop_demo`)
+> 展示基于 OT-CFM 流匹配策略的 MuJoCo 实时闭环控制执行效果。
 
 https://github.com/user-attachments/assets/7f47c0bf-b79f-4339-9bb6-8b3485627535
 
 </details>
 ---
+
 
 ## Featured Open-Source & Research Systems · 代表性工程项目
 
