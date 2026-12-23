@@ -1,0 +1,57 @@
+name: Update Google Scholar Metrics
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # 每周一自动更新
+  workflow_dispatch:     # 支持手动在 Actions 页面一键触发
+
+permissions:
+  contents: write
+
+jobs:
+  update-scholar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Scholar Citations & h-index
+        run: |
+          pip install requests beautifulsoup4
+          python - <<'EOF'
+          import json, os, re, requests
+          from bs4 import BeautifulSoup
+
+          url = "https://scholar.google.com/citations?user=BFJ8x2wAAAAJ&hl=en"
+          headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"}
+          resp = requests.get(url, headers=headers, timeout=20)
+          resp.raise_for_status()
+
+          soup = BeautifulSoup(resp.text, "html.parser")
+          cells = [td.get_text(strip=True) for td in soup.select("#gsc_rsb_st td.gsc_rsb_std")]
+          if len(cells) < 3:
+              raise RuntimeError("Failed to parse Scholar metrics (possibly rate-limited).")
+
+          citations, h_index = cells[0], cells[2]
+          os.makedirs("assets", exist_ok=True)
+
+          with open("assets/scholar_citations.json", "w", encoding="utf-8") as f:
+              json.dump({"schemaVersion": 1, "label": "Citations", "message": citations, "color": "F59E0B"}, f, indent=2)
+
+          with open("assets/scholar_hindex.json", "w", encoding="utf-8") as f:
+              json.dump({"schemaVersion": 1, "label": "h-index", "message": h_index, "color": "0EA5E9"}, f, indent=2)
+
+          print(f"Updated: Citations={citations}, h-index={h_index}")
+          EOF
+
+      - name: Commit updated badges
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/scholar_citations.json assets/scholar_hindex.json
+          git diff --staged --quiet || git commit -m "chore: update Google Scholar metrics"
+          git push
